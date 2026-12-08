@@ -1,0 +1,39 @@
+[
+ {
+  "last_updated": 1796750418,
+  "legal": "Synthetic legal notice entry (the real feed starts with one)."
+ },
+ {
+  "slug": "remote-automation-engineer-example-201",
+  "id": "201",
+  "epoch": 1796662859,
+  "date": "2026-12-07T17:00:59+00:00",
+  "company": "Example Automation",
+  "position": "Automation Engineer",
+  "tags": [
+   "n8n",
+   "automation"
+  ],
+  "description": "<p>We build <strong>data pipelines</strong> with SQL, Oracle and n8n.</p><ul><li>Remote</li><li>Contract</li></ul>",
+  "location": "Latin America",
+  "url": "https://remoteok.com/remote-jobs/remote-automation-engineer-example-201",
+  "salary_min": 50000,
+  "salary_max": 70000
+ },
+ {
+  "slug": "remote-support-sample-202",
+  "id": "202",
+  "epoch": 1796662000,
+  "date": "2026-12-07T16:46:40+00:00",
+  "company": "Sample Support",
+  "position": "Implementation Specialist",
+  "tags": [
+   "support"
+  ],
+  "description": "<p>Customer onboarding.</p>",
+  "location": "US Only",
+  "url": "https://remoteok.com/remote-jobs/remote-support-sample-202",
+  "salary_min": 0,
+  "salary_max": 0
+ }
+]

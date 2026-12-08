@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "outDir": ".",
+  "digestSize": 15,
+  "countryCode": "BR",
+  "sources": ["remotive", "remoteok", "wwr", "himalayas", "jobicy", "workingnomads"],
+  "himalayasQueries": ["sql", "data engineer", "automation", "n8n", "oracle", "ai engineer"],
+  "profile": {
+    "minScore": 40,
+    "maxYearsRequired": 8,
+    "allowRegions": ["brazil", "brasil", "latam", "latin america", "south america", "americas", "worldwide", "anywhere", "anywhere in the world", "global"],
+    "preferRegions": ["brazil", "brasil", "latam", "latin america", "south america"],
+    "denyTitleRegions": ["us", "usa", "united states", "canada", "uk", "europe", "eu", "emea", "apac", "india", "colombia", "mexico", "argentina", "chile", "peru", "philippines", "germany", "spain", "poland", "portugal"],
+    "excludeTitle": ["sales", "account executive", "marketing", "designer", "nurse", "recruiter", "customer success", "customer support", "sdr", "bdr", "lawyer", "accountant", "ios", "android", "blockchain", "solidity", "embedded"],
+    "keywords": {
+      "strong": ["sql", "pl/sql", "oracle", "n8n", "etl", "data engineer", "data engineering", "integration", "integrations", "automation", "ai agent", "ai agents", "llm", "claude", "postgres", "postgresql", "supabase", "power bi", "erp"],
+      "medium": ["node.js", "javascript", "typescript", "react", "api", "rest", "python", "docker", "aws", "analytics", "dashboard", "bi", "rlhf", "ai trainer", "ai training", "data annotation", "prompt", "zapier", "c#", ".net"]
+    }
+  },
+  "review": {
+    "enabled": false,
+    "cvPath": "./cv.md",
+    "model": "sonnet",
+    "maxJobs": 8,
+    "language": "English"
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "jobCount": 2,
+ "jobs": [
+  {
+   "id": 301,
+   "url": "https://jobicy.com/jobs/301-bi-analyst",
+   "jobTitle": "BI Analyst",
+   "companyName": "Example Analytics",
+   "jobIndustry": [
+    "Data Science & Analytics"
+   ],
+   "jobType": [
+    "Part-Time"
+   ],
+   "jobGeo": "LATAM",
+   "jobLevel": "Midweight",
+   "jobDescription": "<p>We build <strong>data pipelines</strong> with SQL, Oracle and n8n.</p><ul><li>Remote</li><li>Contract</li></ul>",
+   "pubDate": "2026-12-08T12:16:18+00:00",
+   "salaryMin": 2000,
+   "salaryMax": 3000,
+   "salaryCurrency": "USD",
+   "salaryPeriod": "monthly"
+  },
+  {
+   "id": 302,
+   "url": "https://jobicy.com/jobs/302-dev",
+   "jobTitle": "Developer",
+   "companyName": "Sample Co",
+   "jobIndustry": [
+    "Dev"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "Argentina",
+   "jobDescription": "<p>Go.</p>",
+   "pubDate": "2026-12-08T11:00:00+00:00"
+  }
+ ]
+}

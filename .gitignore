@@ -1,0 +1,14 @@
+node_modules/
+config.json
+seen.json*
+*.md.tmp
+/out/
+20*.md
+20*.json
+cv*
+.env
+.env.*
+*.log
+.DS_Store
+config.*.json
+!config.example.json

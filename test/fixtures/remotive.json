@@ -1,0 +1,36 @@
+{
+ "job-count": 2,
+ "jobs": [
+  {
+   "id": 101,
+   "url": "https://remotive.com/remote-jobs/software-dev/data-engineer-101",
+   "title": "Data Engineer",
+   "company_name": "Example Data Co",
+   "category": "Software Development",
+   "tags": [
+    "sql",
+    "etl"
+   ],
+   "job_type": "contract",
+   "publication_date": "2026-12-07T01:10:52",
+   "candidate_required_location": "Worldwide",
+   "salary": "$40-60/hr",
+   "description": "<p>We build <strong>data pipelines</strong> with SQL, Oracle and n8n.</p><ul><li>Remote</li><li>Contract</li></ul>"
+  },
+  {
+   "id": 102,
+   "url": "https://remotive.com/remote-jobs/software-dev/backend-102",
+   "title": "Backend Developer",
+   "company_name": "Sample Labs",
+   "category": "Software Development",
+   "tags": [
+    "node.js"
+   ],
+   "job_type": "full_time",
+   "publication_date": "2026-12-06T10:00:00",
+   "candidate_required_location": "USA",
+   "salary": "",
+   "description": "<p>Node.js APIs.</p>"
+  }
+ ]
+}

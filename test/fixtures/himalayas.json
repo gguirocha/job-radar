@@ -1,0 +1,30 @@
+{
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 1,
+ "jobs": [
+  {
+   "title": "Oracle PL/SQL Developer",
+   "excerpt": "Synthetic",
+   "companyName": "Example Systems",
+   "employmentType": "Contractor",
+   "minSalary": 30,
+   "maxSalary": 45,
+   "salaryPeriod": "hourly",
+   "currency": "USD",
+   "seniority": [
+    "Mid-level"
+   ],
+   "locationRestrictions": [
+    "Brazil"
+   ],
+   "categories": [
+    "Database"
+   ],
+   "description": "<p>We build <strong>data pipelines</strong> with SQL, Oracle and n8n.</p><ul><li>Remote</li><li>Contract</li></ul>",
+   "pubDate": 1796749477,
+   "applicationLink": "https://himalayas.app/companies/example-systems/jobs/oracle-plsql-developer",
+   "guid": "https://himalayas.app/companies/example-systems/jobs/oracle-plsql-developer"
+  }
+ ]
+}
